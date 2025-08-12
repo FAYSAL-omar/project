@@ -1,0 +1,332 @@
+
+body{
+  margin: 0%;
+}
+
+/* start header section */
+header{
+  
+  width: 100%;
+  height: 955px;
+  background-image: url(img/drew-coffman-1872.jpg);
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+
+
+header .links a{
+  color:brown;
+  float: right;
+  margin-right: 20px;
+  text-decoration: none;
+  font-size: larger;
+  color: aliceblue;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header .links{
+  margin-right: 80px;
+  margin-top: 20px;
+  float: right;
+}
+
+.photo img{
+  
+  width: 222px;
+  height: 60px;
+  margin-top: 10px;
+  margin-left: 95px;
+
+}
+
+.clearfix{
+  clear: both;
+}
+
+ div.content{
+  /* color:cadetblue; */
+  text-align: center;
+  margin-top: 150px;
+}
+
+div.content h3{
+  font-size: x-large;
+  color: aliceblue;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+div.content h1{
+  font-size: 70px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: aliceblue;
+}
+div.content p{
+  font-size: x-large;
+  color: aliceblue;
+}
+
+div.content .b1{
+  color: aliceblue;
+  margin-right: 2px;
+  padding: 20px 40px;
+  font-size: large;
+  background-color: darkgoldenrod;
+  border-color: transparent;
+}
+
+div.content .b2{
+  color: aliceblue;
+  margin-left: 2px;
+  padding:20px 40px ;
+  font-size: large;
+  background-color: transparent;
+border-color: aliceblue;
+}
+
+div.content button{
+  border-radius: 7%;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* End header section */
+
+/* start div one section */
+.text1{
+    float: left;
+    width: 50%;
+    margin-left: 5%;
+}
+div img{
+    float: left;
+    width: 40%;
+    margin-top: 2%;
+    margin-left: 3%;
+}
+.text1 h1{
+  margin-left: 45%;
+  font-family: cursive;
+}
+.text1 p{
+  font-size:x-large;
+  margin-left: 5%;
+  margin-top: 4%;
+  font-family: Arial, Helvetica, sans-serif;
+  color: grey;
+  text-align: center;
+}
+.text1 ul{
+  font-size: x-large;
+  margin-top: 5%;
+  font-family: Arial, Helvetica, sans-serif;
+  color: grey;
+}
+.clear1{
+  clear: both;
+}
+/* End div one section */
+
+/* start div two section */
+.text2{
+  float: right;
+width: 40%;
+text-align: center;
+margin-top: 3%;
+}
+
+.text2 h1{
+  font-family: cursive;
+}
+
+.text2 p{
+  font-size: x-large;
+  font-family: Arial, Helvetica, sans-serif;
+  color: gray;
+}
+
+.two img{
+  float: right;
+  width: 50%;
+  margin-right: 3%;
+}
+.clear2{
+  clear: both;
+}
+/* End div two section */
+
+/* start text3 section */
+.text3{
+  text-align: center;
+}
+.text3 h1{
+  font-family: cursive;
+}
+
+.text3 p{
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: grey;
+}
+/* End text3 section */
+
+
+/* start div group section */
+
+.group div{
+  float: left;
+  width: 30%;
+  text-align: center;
+  margin-left: 2%;
+}
+
+.group img{
+  width:100%;
+  
+}
+
+.group h3{
+  font-family: cursive;
+}
+
+.group p{
+  color: grey;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+/* End div group section */
+
+
+/* start footer section */
+
+footer div.content2{
+  float: left;
+  margin-left: 70px;
+  width: 50%;
+  margin-top: 30px;
+}
+
+div.content2 h1{
+  text-align: center;
+  font-family: sans-serif;
+  font-size: x-large;
+}
+
+div.content2 p{
+  text-align: center;
+  font-size: medium;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+div.content2 ul li{
+  margin-top: 40px;
+  font-size: large;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  color: grey;
+  padding-left: 20px;
+}
+
+
+div.map iframe{
+  float: right;
+  width: 400px;
+  height: 400px;
+  margin-right: 360px;
+  margin-top: 30px;
+}
+.clearfix2{
+  clear: both;
+}
+
+
+div.content4{
+  float: left;
+  width: 20%;
+  text-align: center;
+  margin-left: 70px;
+}
+
+div.content4 h6{
+  margin-bottom: 0px;
+  font-size: larger;
+  font-family: cursive;
+}
+
+div.content5{
+  float: left;
+  width: 25%;
+  text-align: center;
+}
+
+div.content5 h5{
+  margin-bottom: 0px;
+  font-size: larger;
+  font-family: cursive;
+}
+
+div.content6{
+  float: left;
+  width: 20%;
+  text-align: center;
+  
+}
+
+div.content6 h6{
+  margin-bottom: 0px;
+  font-size: large;
+  font-family: cursive;
+}
+
+div.content7{
+  float: left;
+  width: 20%;
+  text-align: center;
+  margin-left: 80px;
+}
+
+div.content7 h6{
+  margin-bottom: 0px;
+  font-size: larger;
+  font-family: cursive;
+}
+
+div.content3 p{
+  font-size: large;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+div.content3 ul{
+  font-size: large;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.clear3{
+  clear: both;
+}
+
+div.final{
+  text-align: center;
+  background-color: darkslategrey;
+  width: 100%;
+  height: 190px;
+
+}
+
+.finalimage img{
+  float: left;
+  width: 320px;
+  height: 100px;
+  margin-left: 42% ;
+  
+}
+.clear4{
+  clear: both;
+}
+
+div.content8 h1{
+  font-size: medium;
+  margin-top: 0%;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+
+
+
+
+/* End footer section */
